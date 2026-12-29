@@ -2,7 +2,13 @@
 
 GitHub 저장소의 활동성, 기여자 집중도, 이슈 및 Pull Request 관리 상태를 분석하여 프로젝트의 위험도를 점수로 산출해주는 대시보드 서비스입니다.
 
-🔗 **https://githubriskanalyzer.site**
+🔗 ~~https://githubriskanalyzer.site~~ (비용 문제로 서버를 중지했습니다. 아래 시연 영상을 참고해 주세요.)
+
+## 시연 영상
+
+[![시연 영상](docs/demo.png)](https://github.com/DaeHyuk-kang/GITHUB-RISK-ANALYZER/releases/download/demo/demo.mp4)
+
+이미지를 누르면 영상(MP4, 약 4분, 55MB)을 내려받습니다.
 
 ---
 
