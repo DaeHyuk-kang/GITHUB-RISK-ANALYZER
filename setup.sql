@@ -2,8 +2,8 @@
 CREATE DATABASE IF NOT EXISTS github_risk_analyzer;
 
 -- 2. Create a new user and grant privileges
--- Replace 'GRA-db' and 'kang0430!' with your preferred username and password
-CREATE USER IF NOT EXISTS 'GRA-db'@'localhost' IDENTIFIED BY 'kang0430!';
+-- Replace 'GRA-db' and 'CHANGE_ME' with your preferred username and password
+CREATE USER IF NOT EXISTS 'GRA-db'@'localhost' IDENTIFIED BY 'CHANGE_ME';
 GRANT ALL PRIVILEGES ON github_risk_analyzer.* TO 'GRA-db'@'localhost';
 FLUSH PRIVILEGES;
 
