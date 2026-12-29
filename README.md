@@ -6,9 +6,9 @@ GitHub 저장소의 활동성, 기여자 집중도, 이슈 및 Pull Request 관�
 
 ## 시연 영상
 
-[![시연 영상](docs/demo.gif)](https://github.com/DaeHyuk-kang/GITHUB-RISK-ANALYZER/releases/download/demo/demo.mp4)
+[![시연 영상](docs/demo.gif)](https://youtu.be/vxzhCV5m_oM)
 
-주요 장면 미리보기입니다. 누르면 영상(MP4, 약 4분, 55MB)을 내려받습니다.
+주요 장면 미리보기입니다. 누르면 [YouTube에서 전체 영상](https://youtu.be/vxzhCV5m_oM)(약 4분)을 볼 수 있습니다.
 
 ---
 
