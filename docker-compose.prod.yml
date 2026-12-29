@@ -2,7 +2,7 @@ services:
   db:
     image: mysql:8.0
     ports:
-      - "3306:3306"
+      - "127.0.0.1:3306:3306"
     environment:
       MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?DB_ROOT_PASSWORD is required}
       MYSQL_DATABASE: github_risk_analyzer
@@ -26,6 +26,8 @@ services:
     ports:
       - "3000:3000"
     env_file: .env.prod
+    environment:
+      DB_ROOT_PASSWORD: ""
     restart: unless-stopped
     depends_on:
       db:
@@ -39,6 +41,8 @@ services:
     image: ${ECR_IMAGE}
     command: node src/worker.js
     env_file: .env.prod
+    environment:
+      DB_ROOT_PASSWORD: ""
     restart: unless-stopped
     depends_on:
       db:
